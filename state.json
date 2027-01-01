@@ -34,6 +34,7 @@
 "season:85077:6": "2026-11-20",
 "season:95480:6": "2026-10-14",
 "season:96677:3": "2026-10-30",
+"tv:224377": "2027-01-01",
 "tv:258165": "2026-10-14",
 "tv:279246": "2026-11-27",
 "tv:293610": "2026-11-13"
@@ -205,6 +206,15 @@
 "key": "movie:1286656",
 "o": "I Play Rocky",
 "t": "Рокки — это я",
+"y": "2026"
+},
+"-5333529396:124": {
+"d": "2027-01-01",
+"g": "нф и фэнтези, боевик и приключения",
+"k": "сериал",
+"key": "tv:224377",
+"o": "Harry Potter",
+"t": "Гарри Поттер",
 "y": "2026"
 },
 "-5333529396:13": {
@@ -588,9 +598,9 @@
 },
 "kp_day": {
 "date": "2027-01-01",
-"n": 0
+"n": 70
 },
-"last_digest": "2026-12-25",
+"last_digest": "2027-01-01",
 "members": {
 "291627066": {
 "d": "2026-10-14",
@@ -631,6 +641,17 @@
 "name": "Губка Боб квадратные штаны",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/cbfebd43-13b3-405f-91fe-b91d81d9ebe8/600x900"
 },
+"tt0806910": {
+"checked": "2027-01-01",
+"desc": "Германия – большая и богатая страна. И, по общему мнению, очень законопослушная. Но это не значит, что немецкая полиция сидит без дела. Сейчас злоумышленники овладевают техническими знаниями, все больше преступлений совершается с использованием компьютеров и Интернета. Но и старые методы «отъема» денег преступники не забывают. Грабеж, разбой, шантаж, торговля наркотиками - да мало ли способов у неразборчивых в средствах «ночных бизнесменов»...\nОт Бранденбурга на востоке до Вестфалии на западе, от Шлезвиг-Гольштейна на севере до Баварии на юге – место преступления может быть где угодно, и полиция работает везде!\nВы можете посмотреть, как она работает, как, например, ведут расследование детектив Бринкман из Франкфурта, инспекторы Тил Риттер и Роберт Хэллманн из Берлина, познакомиться с Ингой Люрсен – старшим инспектором отдела убийств из Бремена, с инспекторами Максом Баллауфом и Фредди Шенком из отдела убийств полиции Кельна и со многими другими неприметными героями...",
+"imdb": 7.0,
+"imdb_votes": 3400,
+"kp": 6.259,
+"kp_id": 398972,
+"kp_votes": 731,
+"name": "Место преступления",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1773646/a79fd93d-8148-4ab2-bda0-4028aeeb252f/600x900"
+},
 "tt10098420": {
 "checked": "2026-12-11",
 "desc": "",
@@ -653,14 +674,25 @@
 "name": "Монстр Амазонки",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/92dfed20-6126-4566-ab35-f5694a682186/600x900"
 },
+"tt10691888": {
+"checked": "2027-01-01",
+"desc": "",
+"imdb": 8.3,
+"imdb_votes": 2000,
+"kp": null,
+"kp_id": 1289010,
+"kp_votes": 104,
+"name": "All Elite Wrestling: Dynamite",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1946459/f767e19b-2880-4a4e-9ecb-b0a40faa6663/600x900"
+},
 "tt11041332": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Что страшнее: остаться в лесу или вернуться домой? Финал мистического триллера с Софи Тэтчер и Хилари Суэнк",
 "imdb": 7.6,
-"imdb_votes": 120998,
+"imdb_votes": 121479,
 "kp": 7.457,
 "kp_id": 1321182,
-"kp_votes": 114968,
+"kp_votes": 115350,
 "name": "Шершни",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/ec2326ea-ebf0-4479-8cf7-aa83d1a663aa/600x900"
 },
@@ -720,26 +752,15 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/c42be79b-f42f-47d4-a894-d13dd1c1ff09/600x900"
 },
 "tt12324366": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Греческий бог Зевс обвиняет двенадцатилетнего полубога Перси Джексона в похищении молний.",
 "imdb": 7.0,
-"imdb_votes": 59891,
-"kp": 6.499,
+"imdb_votes": 60518,
+"kp": 6.509,
 "kp_id": 1384617,
-"kp_votes": 13427,
+"kp_votes": 13475,
 "name": "Перси Джексон и Олимпийцы",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/d7e628e1-fc73-4204-b711-072e373814e7/600x900"
-},
-"tt12446086": {
-"checked": "2026-10-30",
-"desc": "Спустя 3 года после поражения в масштабной битве против злодея Эрик Рид возвращается в родной город, в котором его считают виновником разрушений и многочисленных смертей. Потеряв кристалл, который позволял ему становиться Белым Драконом, Эрик собирает новую команду, чтобы вернуть себе силы.",
-"imdb": null,
-"imdb_votes": 0,
-"kp": null,
-"kp_id": 1389749,
-"kp_votes": 1,
-"name": "Легенда о Белом Драконе",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/d38a4a7a-b002-494a-9668-4b70b820095b/600x900"
 },
 "tt13609648": {
 "checked": "2026-11-20",
@@ -775,13 +796,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10853012/b47c7799-e151-44bc-882b-263c943f96eb/600x900"
 },
 "tt13918446": {
-"checked": "2026-12-25",
-"desc": "Мальчик, который выжил, получает письмо из Хогвартса. Масштабная экранизация культовой истории",
-"imdb": null,
-"imdb_votes": 0,
-"kp": null,
+"checked": "2027-01-01",
+"desc": "Мальчик, который выжил, получает письмо из Хогвартса. Новая экранизация любимого фэнтези",
+"imdb": 8.1,
+"imdb_votes": 65674,
+"kp": 8.732,
 "kp_id": 4324441,
-"kp_votes": 18,
+"kp_votes": 30508,
 "name": "Гарри Поттер",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/98beb06c-e861-44a6-9aa3-3e474ee4ac1b/600x900"
 },
@@ -808,24 +829,24 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/34be8ef8-b74d-421f-8885-ad88195d4431/600x900"
 },
 "tt14413964": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Как расколдовать сестру, превращённую в лягушку? Музыкальное фэнтези с голосами Аманды Сайфред и Али Вон",
 "imdb": 6.7,
-"imdb_votes": 8980,
-"kp": 7.337,
+"imdb_votes": 9765,
+"kp": 7.348,
 "kp_id": 13228806,
-"kp_votes": 2443,
+"kp_votes": 2592,
 "name": "Сводные сестры",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/c520b2f4-0681-4cac-8265-4387a373fff8/600x900"
 },
 "tt15203646": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Неподалеку от Ки-Уэста в Южной Флориде турист выуживает из океана мужскую руку с непристойно выставленным средним пальцем. Вскоре она оказывается в распоряжении Эндрю Йенси — полицейского, сосланного в Ки-Уэст из Майами, а теперь и тут временно отстраненного от службы. Никто не хочет заниматься конечностью, но чувство долга мешает Йенси скормить её аллигаторам, как намекает начальство. Вскоре возникает блондинка, утверждающая, что рука принадлежала её мужу, случайно погибшему на рыбалке, но Эндрю кажется, что женщина всхлипывает как-то ненатурально.",
 "imdb": 7.4,
-"imdb_votes": 32961,
-"kp": 7.389,
+"imdb_votes": 33541,
+"kp": 7.393,
 "kp_id": 4527030,
-"kp_votes": 9852,
+"kp_votes": 9891,
 "name": "Плохая обезьяна",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/f1bb19f2-8904-4c1c-acde-008729e168c9/600x900"
 },
@@ -841,13 +862,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/2c834b9e-dcae-433e-958d-5f3e3d5f753d/600x900"
 },
 "tt16995302": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Санта нанимает бывшего вора, чтобы вернуть похищенные подарки. Рождественский экшен с Аланом Ричсоном",
 "imdb": null,
 "imdb_votes": 0,
-"kp": 5.869,
+"kp": 5.874,
 "kp_id": 6750358,
-"kp_votes": 3588,
+"kp_votes": 4282,
 "name": "Человек с мешком",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/48fcacb3-e4a8-4924-8a50-25f39d505b62/600x900"
 },
@@ -863,24 +884,24 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/6a46ddea-0fbb-47f1-ae91-fc28d9011f39/600x900"
 },
 "tt18224594": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Будущее принадлежит репликантам. Фантастический экшен с Мишель Йео и Хантер Шафер",
-"imdb": 6.5,
-"imdb_votes": 22743,
-"kp": 6.484,
+"imdb": 6.6,
+"imdb_votes": 24630,
+"kp": 6.498,
 "kp_id": 4855987,
-"kp_votes": 3937,
+"kp_votes": 4324,
 "name": "Бегущий по лезвию 2099",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/9322d459-b7eb-4fbd-99da-80a742ef4399/600x900"
 },
 "tt18270542": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Сыщик старой школы расследует преступления в мире летающих машин. Стильный неонуар режиссёра «Рататуя»",
 "imdb": 7.4,
-"imdb_votes": 17941,
-"kp": 7.807,
+"imdb_votes": 36923,
+"kp": 7.801,
 "kp_id": 4860200,
-"kp_votes": 5047,
+"kp_votes": 8166,
 "name": "Рэй Ганн",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/7420e35a-367e-4015-93c1-f970a4fab084/600x900"
 },
@@ -917,17 +938,6 @@
 "name": "Собачьи звёзды",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/675ec1da-e2cc-48dc-b441-66a309f68db2/600x900"
 },
-"tt22526100": {
-"checked": "2026-10-30",
-"desc": "После спонтанного поцелуя Олив и Адам — двое учёных — оказываются в фиктивных отношениях, проверяя на практике свои теории — как о любви, так и друг о друге.",
-"imdb": 6.9,
-"imdb_votes": 19685,
-"kp": 7.24,
-"kp_id": 8496236,
-"kp_votes": 12041,
-"name": "Гипотеза любви",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/b23602b7-b76b-4114-a3e5-fbac5a352449/600x900"
-},
 "tt23112594": {
 "checked": "2026-11-27",
 "desc": "Андроид — в поисках человечности. Актуальная сай-фай-драма Marvel с Полом Беттани ",
@@ -951,7 +961,7 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/71f99f95-96c3-4dce-8936-2da94558569e/600x900"
 },
 "tt2321555": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Кот работает в Институте воображения и вдохновения. Однажды его отправляют на задание к брату и сестре, которые не знают, чем заняться.",
 "imdb": 6.5,
 "imdb_votes": 2603,
@@ -982,17 +992,6 @@
 "kp_votes": 440,
 "name": "Мэдден",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/46530a6e-d4db-4444-8226-9685e89af2d6/600x900"
-},
-"tt2531336": {
-"checked": "2026-10-30",
-"desc": "Сенегальский иммигрант Ассан Диоп планирует похитить выставленное на аукцион в Лувре колье Марии-Антуанетты. 25 лет назад за кражу у богатого семейства именно этой драгоценности был несправедливо осуждён его отец, поэтому Ассаном движет месть. Ещё подростком парень зачитывался приключениями джентльмена-грабителя Арсена Люпена и теперь будет действовать в лучших традициях своего книжного кумира.",
-"imdb": 7.5,
-"imdb_votes": 157000,
-"kp": 7.539,
-"kp_id": 719762,
-"kp_votes": 58361,
-"name": "Люпен",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1629390/a7efcbb8-f953-4bf2-a700-2039ef3241a4/600x900"
 },
 "tt2580046": {
 "checked": "2026-11-06",
@@ -1028,13 +1027,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/d0e07fd2-fa09-486c-98c2-245b6fa5b267/600x900"
 },
 "tt27419420": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Продавец рамена возвращается в мир боевых искусств. Фантастический экшен с духом аркад 1990-х",
 "imdb": 5.8,
-"imdb_votes": 39175,
-"kp": 5.806,
+"imdb_votes": 41743,
+"kp": 5.811,
 "kp_id": 5613466,
-"kp_votes": 11041,
+"kp_votes": 11614,
 "name": "Street Fighter",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/7e416077-1b90-4e2c-83d8-a415435a01b3/600x900"
 },
@@ -1071,25 +1070,14 @@
 "name": "Кит: Во тьме глубин",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/c6c9d912-ba47-4414-a605-81c29b85abf9/600x900"
 },
-"tt29356163": {
-"checked": "2026-10-30",
-"desc": "Щенячий патруль попадает в шторм и терпит крушение на неизведанном тропическом острове, населённом динозаврами. Здесь они встречают Рекса — щенка, который давно оказался на острове и стал экспертом по динозаврам. Однако их враг, мэр Хамдингер, безрассудно начинает добычу ресурсов, что приводит к пробуждению спящего вулкана. Теперь Щенячьему патрулю предстоит спасти остров и его обитателей от надвигающейся катастрофы.",
-"imdb": 6.2,
-"imdb_votes": 1286,
-"kp": 7.104,
-"kp_id": 5610120,
-"kp_votes": 2071,
-"name": "Щенячий патруль: Динофильм",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/a500d389-60d2-44b8-9779-8ef04a48192f/600x900"
-},
 "tt29611136": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Вся деревня завидует рыбачке — у неё есть идеальный мужчина из лозы. Романтическое фэнтези с Оливией Колман",
 "imdb": 7.2,
-"imdb_votes": 21027,
-"kp": 7.535,
+"imdb_votes": 22824,
+"kp": 7.522,
 "kp_id": 11095481,
-"kp_votes": 64207,
+"kp_votes": 82588,
 "name": "Плетёный муж",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/98bd0126-766c-4c69-a43d-4d782ee65a44/600x900"
 },
@@ -1125,6 +1113,17 @@
 "kp_votes": 39139,
 "name": "Курьер",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10853012/b87f3676-f3b1-4e1d-a4f6-6a6146e65302/600x900"
+},
+"tt31450459": {
+"checked": "2027-01-01",
+"desc": "Нефтяник едва не губит планету — и сам берётся её спасать. Том Круз в комедии Алехандро Гонсалеса Иньярриту ",
+"imdb": 7.4,
+"imdb_votes": 60866,
+"kp": 7.242,
+"kp_id": 5463546,
+"kp_votes": 7287,
+"name": "Диггер",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703959/96eaee51-391a-4178-baf2-3599902bc42d/600x900"
 },
 "tt31614143": {
 "checked": "2026-12-18",
@@ -1203,6 +1202,17 @@
 "name": "Астрал 6: Они уже здесь",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/445eee30-bf74-4dcf-886b-36510a683acf/600x900"
 },
+"tt32558705": {
+"checked": "2027-01-01",
+"desc": "Он бросает вызов тому, кто превратил выживание в развлечение. В роли злодея — невероятный Рэйф Файнс",
+"imdb": 7.3,
+"imdb_votes": 82352,
+"kp": 7.518,
+"kp_id": 5927239,
+"kp_votes": 44489,
+"name": "Голодные игры: Рассвет Жатвы",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/a05ce079-205b-4853-962a-9bfd522f94b3/600x900"
+},
 "tt32588798": {
 "checked": "2026-11-06",
 "desc": "Кайли, старшая дочь Салли Оуэнс, начинает раскрывать семейные тайны и развивает свои собственные тёмные способности. Семья оказывается втянута в многовековую борьбу за то, чтобы наконец снять проклятие, которое преследует их род на протяжении поколений.\nЖенщины из семьи Оуэнс — Салли, Джиллиан, тёти Фрэнсис и Бриджит — должны вновь объединиться и отправиться в Великобританию, чтобы противостоять источнику своей магии и спасти следующее поколение своей семьи.",
@@ -1235,17 +1245,6 @@
 "kp_votes": 1512,
 "name": "Флорист",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/f211d0cb-eaae-42bc-bfe7-62b5cdc80f49/600x900"
-},
-"tt33539520": {
-"checked": "2026-10-30",
-"desc": "Частная сыщица Фрэнсис Нили — бывший мастер-сержант специального подразделения военной полиции и верная напарница Джека Ричера. Нили узнаёт о загадочной смерти своего друга Томми, чью гибель полиция считает несчастным случаем или самоубийством. Не доверяя официальной версии, она начинает собственное расследование вместе с детективом чикагской полиции Хадсоном Райли.",
-"imdb": 7.8,
-"imdb_votes": 6624,
-"kp": 7.096,
-"kp_id": 9168581,
-"kp_votes": 2595,
-"name": "Нили",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/e8b23aa9-af30-4c24-9424-cf2ea0c6affe/600x900"
 },
 "tt33764258": {
 "checked": "2026-11-20",
@@ -1291,25 +1290,14 @@
 "name": "Галеристка",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/f7b321c0-cf9c-4ee8-b7cc-f34fb3ae07ae/600x900"
 },
-"tt34384900": {
-"checked": "2026-10-30",
-"desc": "Случайное знакомство приводит Майю — умную и ироничную медсестру — к бурному роману, который направляет её жизнь по неожиданному пути.",
-"imdb": null,
-"imdb_votes": 0,
-"kp": 6.778,
-"kp_id": 8683406,
-"kp_votes": 1847,
-"name": "Любовь твоей жизни",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/f918e32f-d71c-46d5-8a9c-5379d5d59cf1/600x900"
-},
 "tt34385689": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Братья ставят на кон семью в погоне за деньгами. Криминальная драма с Адамом Драйвером и Скарлетт Йоханссон",
 "imdb": 6.7,
-"imdb_votes": 11473,
-"kp": 6.442,
+"imdb_votes": 14086,
+"kp": 6.455,
 "kp_id": 7420147,
-"kp_votes": 5502,
+"kp_votes": 9444,
 "name": "Бумажный тигр",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/872f1f90-ba08-4c8c-8629-6c591b30fe48/600x900"
 },
@@ -1325,24 +1313,35 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703959/d4727f3e-fca2-4563-aa23-9517ac649a15/600x900"
 },
 "tt34890576": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "На что пойдёт актёр, потерявший лицо и карьеру? Боди-хоррор DC, объединивший «Джокера» и «Субстанцию»",
 "imdb": 7.3,
-"imdb_votes": 87920,
-"kp": 7.135,
+"imdb_votes": 95696,
+"kp": 7.124,
 "kp_id": 6712328,
-"kp_votes": 25469,
+"kp_votes": 28171,
 "name": "Клэйфейс",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/f49d42da-8401-47e2-8155-f15021fd74f3/600x900"
 },
+"tt34966140": {
+"checked": "2027-01-01",
+"desc": "Грег сам становится придирчивым свёкром, когда сын решает жениться. Возвращение франшизы с Беном Стиллером",
+"imdb": 6.2,
+"imdb_votes": 14186,
+"kp": 6.181,
+"kp_id": 7530286,
+"kp_votes": 2435,
+"name": "Знакомство с Факерами: Новая глава",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/16490236/f92731a8-5e6d-4626-9752-dbfc4f5cddc2/600x900"
+},
 "tt35410859": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Служба опеки обвиняет семью в жестоком обращении с детьми. Драма с Ренатой Реинсве, победившая в Каннах",
 "imdb": 7.4,
-"imdb_votes": 16584,
-"kp": 7.237,
+"imdb_votes": 18250,
+"kp": 7.196,
 "kp_id": 7029820,
-"kp_votes": 8641,
+"kp_votes": 12172,
 "name": "Фьорд",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/a460fa4e-d0ac-4e0f-8d41-e74c7c6368b7/600x900"
 },
@@ -1401,25 +1400,14 @@
 "name": "Как ограбить банк",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/4dd613d6-ab95-4c6b-8c21-4ff3768f1726/600x900"
 },
-"tt35934755": {
-"checked": "2026-10-30",
-"desc": "Рыбацкому городку угрожает чудовище из недр океана. Зловещий триллер с Джошем Хартнеттом и Чарли Хитоном ",
-"imdb": 6.4,
-"imdb_votes": 200,
-"kp": 6.269,
-"kp_id": 14029326,
-"kp_votes": 9485,
-"name": "Глубина",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/ba698adf-2fcb-453c-afe4-59f5d5aafefa/600x900"
-},
 "tt36408401": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Бывший каскадёр решает проблемы кинозвёзд. Криминальная комедия Дэвида Финчера по сценарию Квентина Тарантино",
-"imdb": 7.5,
-"imdb_votes": 23348,
-"kp": 7.34,
+"imdb": 7.3,
+"imdb_votes": 59385,
+"kp": 7.369,
 "kp_id": 7572806,
-"kp_votes": 3040,
+"kp_votes": 10408,
 "name": "Новые похождения Клиффа Бута",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/e7978ad4-71a4-4b14-9b74-82e34c7053fd/600x900"
 },
@@ -1479,13 +1467,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/0f9b4707-e522-43ec-ace9-c8e16e62db17/600x900"
 },
 "tt36596607": {
-"checked": "2026-12-18",
+"checked": "2027-01-01",
 "desc": "",
-"imdb": 7.5,
-"imdb_votes": 52,
+"imdb": 7.6,
+"imdb_votes": 89,
 "kp": null,
 "kp_id": 13326994,
-"kp_votes": 18,
+"kp_votes": 55,
 "name": "Древние музыкальные записи",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/6753e570-cd9f-4b50-aa79-8b99d42367ac/600x900"
 },
@@ -1511,17 +1499,6 @@
 "name": "",
 "poster": ""
 },
-"tt36809539": {
-"checked": "2026-10-30",
-"desc": "",
-"imdb": 5.3,
-"imdb_votes": 43,
-"kp": null,
-"kp_id": 14169868,
-"kp_votes": 16,
-"name": "",
-"poster": ""
-},
 "tt36823912": {
 "checked": "2026-12-04",
 "desc": "",
@@ -1532,17 +1509,6 @@
 "kp_votes": 19,
 "name": "",
 "poster": ""
-},
-"tt36841161": {
-"checked": "2026-10-30",
-"desc": "Весёлые хеллоуинские приключения с отсылками к культовым ужастикам. Билеты — на Кинопоиске!",
-"imdb": 7.1,
-"imdb_votes": 2232,
-"kp": null,
-"kp_id": 7918531,
-"kp_votes": 374,
-"name": "Барашек Шон и Чудище Лохматое",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/da4d8727-624a-4f5e-a0be-fe48e46836d5/600x900"
 },
 "tt36843594": {
 "checked": "2026-12-04",
@@ -1566,17 +1532,6 @@
 "name": "Йеллоустоун: Маршалы",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/fc37c8d7-84f9-48f8-8247-3d84d821c2e6/600x900"
 },
-"tt36983905": {
-"checked": "2026-10-30",
-"desc": "Бедняк становится предводителем крестьянского мятежа XIV века. Эндрю Гарфилд в экшен-драме Пола Гринграсса",
-"imdb": 6.2,
-"imdb_votes": 4027,
-"kp": 6.579,
-"kp_id": 8005532,
-"kp_votes": 9374,
-"name": "Восставший",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/a053f606-18fd-4a83-bbba-21063d9ed4ea/600x900"
-},
 "tt37180686": {
 "checked": "2026-12-04",
 "desc": "",
@@ -1589,13 +1544,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/55017b70-da7a-4c5a-a585-f463df328668/600x900"
 },
 "tt37196475": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Расселл Ли Вашингтон‑мл. — киллер и бывший заключённый, который теперь не может найти себе место в родном Новом Орлеане. К тому же он отказывается выполнять новый заказ — устранить Дуайта, с которым он подружился в тюрьме. Ли решает начать жизнь сначала и отправляется в город Фриско в Техасе, чтобы вместе с Дуайтом с нуля строить криминальную империю.",
 "imdb": null,
 "imdb_votes": 0,
-"kp": null,
+"kp": 7.357,
 "kp_id": 8251366,
-"kp_votes": 127,
+"kp_votes": 277,
 "name": "Король Фриско",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/396d32c2-c9bd-4ee4-8b06-bfe4c750a7b1/600x900"
 },
@@ -1621,14 +1576,25 @@
 "name": "Бадди",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/5a09b01f-9f4f-47a0-8af4-fdc899a245fd/600x900"
 },
+"tt37304295": {
+"checked": "2027-01-01",
+"desc": "Томас Манн с дочерью путешествует по разрушенной Германии 1949 года. Драма режиссёра «Холодной войны»",
+"imdb": 7.3,
+"imdb_votes": 5879,
+"kp": 7.398,
+"kp_id": 9806716,
+"kp_votes": 272,
+"name": "Отечество",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/6c4ce61b-6da8-4ad6-a83e-d56a53bb2f88/600x900"
+},
 "tt37433759": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Кэтрин Декер — старший помощник на атомной подводной лодке «Канзас» — начинает встречаться с министром обороны Уэббом Престоном. Вскоре Кэтрин понимает, что Уэбб может быть частью опасного заговора, который угрожает не только команде её судна, но и всему миру.",
 "imdb": 5.1,
-"imdb_votes": 9866,
-"kp": 5.57,
+"imdb_votes": 10785,
+"kp": 5.597,
 "kp_id": 13002773,
-"kp_votes": 313,
+"kp_votes": 337,
 "name": "Тринити",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/3b129a85-b54c-4af6-b514-ba57de37b633/600x900"
 },
@@ -1655,13 +1621,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4716873/c48131bd-d727-448a-9992-baa2f0ae19ae/600x900"
 },
 "tt37593192": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Одинокая мать Джой обещает своей дочери любой ценой прийти на её игру. Однако день женщины идёт наперекосяк: череда бытовых неприятностей доходит до того, что Джой обвиняют в ограблении банка.",
 "imdb": null,
 "imdb_votes": 0,
-"kp": 6.266,
+"kp": 6.271,
 "kp_id": 8499666,
-"kp_votes": 2975,
+"kp_votes": 3625,
 "name": "День наперекосяк",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/3abc789f-8171-4722-b2d6-4db5f97ec6be/600x900"
 },
@@ -1687,17 +1653,6 @@
 "name": "Двое против урагана",
 "poster": ""
 },
-"tt37971717": {
-"checked": "2026-10-30",
-"desc": "Вымотанный боями на базе ЦРУ в Польше и в американском аэропорту, лейтенант спецназа Джейк Харрис получает новое задание. Он должен помешать бывшему боевому товарищу Эллиоту Картеру, который утратил веру в страну, и его отряду вывести из строя систему противоракетной обороны США.",
-"imdb": 5.1,
-"imdb_votes": 294,
-"kp": 5.427,
-"kp_id": 9932880,
-"kp_votes": 508,
-"name": "Один последний выстрел",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4716873/1768d33f-dafe-4c2b-bd7e-af42a7d713a6/600x900"
-},
 "tt37972251": {
 "checked": "2026-11-06",
 "desc": "Истории громких судебных дел.",
@@ -1710,13 +1665,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703959/03f59338-70f3-4eb2-9a92-448f91b2af8d/600x900"
 },
 "tt38058097": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Завсегдатай ночных клубов узнаёт, что у него есть десятилетний сын. Трогательное драмеди студии A24",
-"imdb": 8.1,
-"imdb_votes": 8493,
-"kp": 7.742,
+"imdb": 7.9,
+"imdb_votes": 13266,
+"kp": 7.866,
 "kp_id": 11930430,
-"kp_votes": 119,
+"kp_votes": 469,
 "name": "Тусовщик",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/6e41eed3-dbfb-4875-a76a-1d502c0b33bb/600x900"
 },
@@ -1775,6 +1730,28 @@
 "name": "Гениальный план",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/f5e8c226-3a63-4c6e-b849-ecb76800a5ac/600x900"
 },
+"tt38686316": {
+"checked": "2027-01-01",
+"desc": "Генри Фицджеральд — инженер по системам вооружения и бывший солдат сил специального назначения — ведёт тихую жизнь в небольшом городе в штате Вайоминг. Когда крупная компания по управлению активами пытается завладеть землёй соседей, Генри встаёт на их защиту и использует свои навыки и разработки.",
+"imdb": null,
+"imdb_votes": 0,
+"kp": 5.915,
+"kp_id": 9416861,
+"kp_votes": 296,
+"name": "Призрачный солдат",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/55492be0-8fb1-4805-bd00-6fa3875b712c/600x900"
+},
+"tt38773219": {
+"checked": "2027-01-01",
+"desc": "В канун Рождества три духа дают скупцу шанс изменить судьбу. Готическое фэнтези с Джонни Деппом",
+"imdb": 7.1,
+"imdb_votes": 33169,
+"kp": 7.628,
+"kp_id": 9834156,
+"kp_votes": 14076,
+"name": "Скрудж",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/ae88c554-59a1-4c5e-bd7f-a36c87f0bf34/600x900"
+},
 "tt38793125": {
 "checked": "2026-11-27",
 "desc": "Испания, 2013. Только что ограбившая банк банда воров попадает в ДТП, и обнаруживается все, что каждый скрывал: ложь и предательство, начавшиеся задолго до кражи.",
@@ -1787,26 +1764,26 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/2ae1cd42-49ad-4bfc-a9b3-ad1db0a3cb47/600x900"
 },
 "tt38807532": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "",
-"imdb": 7.3,
-"imdb_votes": 2699,
-"kp": 7.158,
+"imdb": 7.2,
+"imdb_votes": 4025,
+"kp": 7.19,
 "kp_id": 12935331,
-"kp_votes": 616,
+"kp_votes": 877,
 "name": "",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/16490236/5a2a9fb8-6003-47ed-8661-980b3bbb1907/600x900"
 },
 "tt38884617": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Чикаго. Ленор Линдси с детства любит выпечку и десерты — эту страсть она переняла от своей любящей матери. Однако во взрослой жизни её талант и увлечения отошли на задний план, поскольку Ленор стала бухгалтером.\nНо однажды, когда ей отказывают в повышении на работе, женщина решает рискнуть всем и открыть собственную пекарню.",
 "imdb": 6.8,
-"imdb_votes": 933,
-"kp": 6.885,
+"imdb_votes": 6494,
+"kp": 6.902,
 "kp_id": 14711800,
-"kp_votes": 200,
+"kp_votes": 898,
 "name": "Не жалей сахара",
-"poster": ""
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/9de00add-be8f-42e4-85c0-8af5963f9f99/600x900"
 },
 "tt38973703": {
 "checked": "2026-12-18",
@@ -1896,6 +1873,17 @@
 "name": "",
 "poster": ""
 },
+"tt39384188": {
+"checked": "2027-01-01",
+"desc": "",
+"imdb": 4.3,
+"imdb_votes": 335,
+"kp": null,
+"kp_id": 15842254,
+"kp_votes": 24,
+"name": "Месть",
+"poster": ""
+},
 "tt39396318": {
 "checked": "2026-12-18",
 "desc": "",
@@ -1906,17 +1894,6 @@
 "kp_votes": 20,
 "name": "",
 "poster": ""
-},
-"tt39649289": {
-"checked": "2026-10-30",
-"desc": "",
-"imdb": null,
-"imdb_votes": 0,
-"kp": null,
-"kp_id": 14297308,
-"kp_votes": 0,
-"name": "Вампирский карнавал",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/8e30fc80-0f92-4cc6-bc0d-109a9d666dde/600x900"
 },
 "tt39943756": {
 "checked": "2026-12-18",
@@ -1951,38 +1928,27 @@
 "name": "Баба-яга",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/78f8ae3d-9ac0-4dc0-93be-ecea63b59105/600x900"
 },
-"tt40385667": {
-"checked": "2026-10-30",
-"desc": "Джим и его мать плывут за кладом капитана Флинта. Новая экранизация знаменитого романа Стивенсона",
-"imdb": null,
-"imdb_votes": 0,
-"kp": 7.39,
-"kp_id": 11467031,
-"kp_votes": 4985,
-"name": "Остров сокровищ",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/4c166ec7-7044-41c7-803a-1cdd171b8cfe/600x900"
-},
 "tt41939482": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "1258 год, монгольское нашествие на Корё. Отряд лучших воинов отправляется защищать национальное сокровище.",
-"imdb": 7.2,
-"imdb_votes": 302,
+"imdb": 7.3,
+"imdb_votes": 368,
 "kp": null,
 "kp_id": 7186756,
-"kp_votes": 37,
+"kp_votes": 51,
 "name": "Священная драгоценность",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/018ef8b3-8245-415f-9fd0-7b2e8607e33f/600x900"
 },
-"tt43655467": {
-"checked": "2026-10-30",
+"tt43630561": {
+"checked": "2027-01-01",
 "desc": "",
 "imdb": null,
 "imdb_votes": 0,
 "kp": null,
-"kp_id": 13135908,
-"kp_votes": 127,
-"name": "Али Джи: Кто я?",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/fc2c24fc-71b0-4bb0-b6fb-731d1256ec59/600x900"
+"kp_id": 15416925,
+"kp_votes": 1,
+"name": "День",
+"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/3d396580-bae7-471f-9bd7-a0f4e4e123c2/600x900"
 },
 "tt4406178": {
 "checked": "2026-11-27",
@@ -2017,19 +1983,8 @@
 "name": "",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/51cd370d-d358-490c-b313-be3099915203/600x900"
 },
-"tt47657999": {
-"checked": "2026-10-30",
-"desc": "",
-"imdb": 6.3,
-"imdb_votes": 1301,
-"kp": null,
-"kp_id": 14001407,
-"kp_votes": 4,
-"name": "बबीता सिंह रिपोर्टिंग",
-"poster": "https://image.tmdb.org/t/p/w500/8HoxgJXbDWadzBFYGazuRH7xTqK.jpg"
-},
 "tt49892305": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "",
 "imdb": null,
 "imdb_votes": 0,
@@ -2049,6 +2004,17 @@
 "kp_votes": 636,
 "name": "История Дерри",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/3a086313-8052-40f1-a94f-6d43206ebf3f/600x900"
+},
+"tt52075430": {
+"checked": "2027-01-01",
+"desc": "",
+"imdb": 6.6,
+"imdb_votes": 1014,
+"kp": null,
+"kp_id": 15860936,
+"kp_votes": 0,
+"name": "",
+"poster": ""
 },
 "tt5622316": {
 "checked": "2026-11-20",
@@ -2072,25 +2038,14 @@
 "name": "Без груди нет рая",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1773646/f88c5e8d-0079-49ce-a1b4-3afcd12e893d/600x900"
 },
-"tt6262770": {
-"checked": "2026-10-30",
-"desc": "Бхотия Тенцинг Норгей — опытный и одарённый альпинист, который вырос в Гималаях и с детства мечтал покорить Джомолунгму. В 1953 году, после неудачной попытки с швейцарской группой, он заручается поддержкой секретаря британской экспедиции на Эверест Джилл Хендерсон. Вместе они убеждают главу экспедиции полковника Джона Ханта включить Норгея в состав команды в качестве полноценного участника, а не просто носильщика и подручного. Так Тенцинг получает ещё один шанс достичь вершины Джомолунгмы.",
-"imdb": 7.7,
-"imdb_votes": 289,
-"kp": 7.371,
-"kp_id": 13421214,
-"kp_votes": 3093,
-"name": "Тенцинг",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/d907e586-d607-4108-ae6f-ff60bf72e5ed/600x900"
-},
 "tt6611324": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Суровая Ханна притворяется девушкой известного актёра. Ромком со звёздами «Сплетницы» и «Сверхъестественного»",
 "imdb": 6.1,
-"imdb_votes": 20794,
-"kp": 6.274,
+"imdb_votes": 21443,
+"kp": 6.264,
 "kp_id": 14710457,
-"kp_votes": 3414,
+"kp_votes": 3674,
 "name": "Телохранительница",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/99e54ef1-70e5-450b-ace2-e2c612f18b71/600x900"
 },
@@ -2139,13 +2094,13 @@
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/ccc3bdf4-32ec-4384-8e74-2c80c03005ee/600x900"
 },
 "tt8962124": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "desc": "Амбициозная американка учится жить по-французски. Лили Коллинз в ромкоме создателей «Секса в большом городе»",
 "imdb": 6.8,
-"imdb_votes": 146654,
-"kp": 7.434,
+"imdb_votes": 148085,
+"kp": 7.433,
 "kp_id": 1190441,
-"kp_votes": 91369,
+"kp_votes": 91632,
 "name": "Эмили в Париже",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/0aa543ae-d7ec-42f1-9169-e88bb6c7d458/600x900"
 },
@@ -2159,17 +2114,6 @@
 "kp_votes": 288,
 "name": "Заводчица",
 "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1898899/17231d53-405a-426b-a2fb-9bf17ec9ea07/600x900"
-},
-"tt9601292": {
-"checked": "2026-10-30",
-"desc": "Группа бывших сотрудников ЦРУ, преследуемых последствиями провальной миссии в Афганистане, отправляется в самое сердце Тегерана, чтобы провести рискованную спасательную операцию, которая становится их последним шансом на искупление.",
-"imdb": 4.7,
-"imdb_votes": 1598,
-"kp": 5.33,
-"kp_id": 5146946,
-"kp_votes": 717,
-"name": "Операция «Возмездие»",
-"poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/51e46655-a2e4-44c1-9a0c-717cf23eb222/600x900"
 }
 },
 "taste": {
